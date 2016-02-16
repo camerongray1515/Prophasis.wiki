@@ -1,6 +1,6 @@
 #### Core & Web on bare Debian 8
-1. Install python3 and python3-pip from repos
-2. pip3 install virtualenv
-3. Create virtualenv
-4. Clone repo
-4. Use pip to install common, web and core packages
+0. Install python3 and python3-pip from repos
+0. pip3 install virtualenv
+0. Create virtualenv
+0. Clone repo
+0. Use pip to install common, web and core packages
