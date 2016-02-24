@@ -5,3 +5,9 @@
 0. Clone repo
 0. Use pip to install common, web and core packages
 0. Run setup scripts for all installed packages
+
+#### Agent on XenServer
+0. Enable CentOS repo
+0. Install gcc, make, openssl, openssl-devel using yum
+0. Add prophasis user
+0. Build and install Python 3 from source (installed to prophasis user's home dir to keep away from rest of system)
