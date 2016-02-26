@@ -1,0 +1,1 @@
+Passing "--status-fd 1" to GPG will output computer readable messages to stdout
