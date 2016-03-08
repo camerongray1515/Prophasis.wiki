@@ -16,3 +16,11 @@
 0. Create virtualenv
 0. Use pip to install agent package
 0. Run agent setup script
+
+#### Agent on FreeBSD
+0. Install Python 3 and PIP from ports
+0. Install virtualenv using pip
+0. Create prophasis user and switch into it
+0. Create and enter virtualenv
+0. Use pip to install agent package
+0. Run agent setup script
